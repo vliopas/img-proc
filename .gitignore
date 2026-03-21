@@ -1,0 +1,13 @@
+build/
+build-*/
+docs/
+*.o
+*.a
+*.so
+*.out
+*.ppm
+*.pgm
+.vscode/
+
+!tests/golden/*.ppm
+!tests/golden/*.pgm

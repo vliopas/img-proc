@@ -1,0 +1,23 @@
+add_executable(bench_grayscale bench_grayscale.c)
+target_link_libraries(bench_grayscale PRIVATE imgproc)
+
+add_executable(bench_gaussian_blur bench_gaussian_blur.c)
+target_link_libraries(bench_gaussian_blur PRIVATE imgproc)
+
+add_executable(bench_sobel bench_sobel.c)
+target_link_libraries(bench_sobel PRIVATE imgproc)
+
+add_executable(bench_erosion bench_erosion.c)
+target_link_libraries(bench_erosion PRIVATE imgproc)
+
+add_executable(bench_dilation bench_dilation.c)
+target_link_libraries(bench_dilation PRIVATE imgproc)
+
+add_executable(bench_opening bench_opening.c)
+target_link_libraries(bench_opening PRIVATE imgproc)
+
+add_executable(bench_closing bench_closing.c)
+target_link_libraries(bench_closing PRIVATE imgproc)
+
+add_executable(bench_histogram_equalization bench_histogram_equalization.c)
+target_link_libraries(bench_histogram_equalization PRIVATE imgproc)
